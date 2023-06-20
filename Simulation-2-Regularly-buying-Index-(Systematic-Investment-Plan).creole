@@ -3,7 +3,7 @@ This simulation converts actual trades history into simulated scenario where the
 
 Actual trades of net investment $4000:
 
-| **Buy / Sell** | **Date** |**Symbol** | **Amount (Price of the day x Qty) **|
+| **Buy / Sell** | **Date** |**Symbol** | **Amount (Price of the day x Qty)**|
 | Buy| 01-Jan-22 |Apple | $1000 |
 | Buy| 15-Jan-22 |Microsoft | $3000 |
 | Sell| 15-Mar-23 |Apple | $1500 |
