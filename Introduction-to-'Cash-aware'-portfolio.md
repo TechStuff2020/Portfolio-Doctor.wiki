@@ -25,5 +25,5 @@ Further extending above concept,
 With above factors duly incorporated in portfolio calculation, benchmarking against an index is now more accurate than simple TWR returns. A benchmark could be -
 
 * Lumpsum all-in: where John instead invests USD 500 upfront in a benchmark index
-* Regular periodic purchase: to mitigate market timing, John would do 4 equal trades of USD 125 (total USD 500) in the set timeframe 
+* Regular periodic purchase: to mitigate market timing, John would do 4 equal trades of USD 125 (total USD 500) in the set timeframe. Number of trades in benchmarking (4) is kept same as his actual number of trades, however, the amounts and time-frames are equally spaced to avoid market timing. The time frame is between his first and last trade. 
 
