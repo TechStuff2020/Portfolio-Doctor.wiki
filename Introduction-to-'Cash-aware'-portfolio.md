@@ -27,3 +27,10 @@ With above factors duly incorporated in portfolio calculation, benchmarking agai
 * Lumpsum all-in: where John instead invests USD 500 upfront in a benchmark index
 * Regular periodic purchase: to mitigate market timing, John would do 4 equal trades of USD 125 (total USD 500) in the set timeframe. Number of trades in benchmarking (4) is kept same as his actual number of trades, however, the amounts and time-frames are equally spaced to avoid market timing. The time frame is between his first and last trade. 
 
+## Limitation
+
+In a scenario below, a large investment, e.g. USD 100,000 is done at a later stage of trading duration. "Cash-aware" method will assume that these funds were available since the beginning, and consider it as cash component of the overall portfolio.
+
+![image](https://github.com/picaYmica/Portfolio-Doctor/assets/20066864/39c918d1-86a7-4475-a11b-9801520a6646)
+
+Conceptually, it can still be argued that it is a fair assumption. In the context of wealth profile of any investor, certain amount is budgeted (or, allocated) for equities. Barring an unlikely scenario of a windfall of lottery, it is fair to assume, John has always been comfortable with holding USD 100,000 in stocks since the beginning. He simply did not choose to do so - in the context of this portfolio. This USD 100,000 costs his in terms of opportunity cost of keeping this cash idle. 
