@@ -27,10 +27,22 @@ With above factors duly incorporated in portfolio calculation, benchmarking agai
 * Lumpsum all-in: where John instead invests USD 500 upfront in a benchmark index
 * Regular periodic purchase: to mitigate market timing, John would do 4 equal trades of USD 125 (total USD 500) in the set timeframe. Number of trades in benchmarking (4) is kept same as his actual number of trades, however, the amounts and time-frames are equally spaced to avoid market timing. The time frame is between his first and last trade. 
 
-## Limitation
+## Limitation 1 - Sharp changes in equities allocation amount
 
 In a scenario below, a large investment, e.g. USD 100,000 is done at a later stage of trading duration. "Cash-aware" method will assume that these funds were available since the beginning, and consider it as cash component of the overall portfolio.
 
 ![image](https://github.com/picaYmica/Portfolio-Doctor/assets/20066864/39c918d1-86a7-4475-a11b-9801520a6646)
 
-Conceptually, it can still be argued that it is a fair assumption. In the context of wealth profile of any investor, certain amount is budgeted (or, allocated) for equities. Barring an unlikely scenario of a windfall of lottery, it is fair to assume, John has always been comfortable with holding USD 100,000 in stocks since the beginning. He simply did not choose to do so - in the context of this portfolio. This USD 100,000 costs his in terms of opportunity cost of keeping this cash idle. 
+Conceptually, it can still be argued that it is a fair assumption. In the context of wealth profile of any investor, certain amount is budgeted (or, allocated) for equities. Barring an unlikely scenario of a windfall lottery, John has always been comfortable with holding USD 100,000 in stocks since the beginning. He simply did not choose to do so - in the context of his trade history. This USD 100,000 costs him in terms of opportunity cost of keeping this cash idle. 
+
+### Mitigation - instead of BUY/HOLD, use recurring investment benchmark
+When equities allocation has sharp changes, users are advised to use a "[Simulation-2](https://github.com/TechStuff2020/Portfolio-Doctor/wiki/Simulation-2-Regularly-buying-Index-(Systematic-Investment-Plan))" where investment in benchmark index is staggered over time.
+
+## Limitation 2 - Booked profits do not count towards the equities budget
+
+When profit booking happens, followed by a large investment, it is assumed that cash gained from previous trades is reinvested. So, when the next purchase is relatively large, e.g. $10,000, in the case below, if $1000 gain was booked before, the calculation would consider $9000 as the investor's net investment, and will benchmark the portfolio against $9000, even if the investor was comfortable with holding $10,000 in equities. Because $1000 was pure profit, it can be argued that only $9000 of "hard-earned money" was invested. 
+
+![image](https://github.com/TechStuff2020/Portfolio-Doctor/assets/20066864/b2e0dbd7-00b2-4c06-b944-ae5baad1d2e7)
+
+### Mitigation - use an aggressive benchmark index
+Effectively, the model is lowering the risk appetite for traders who are quick (and lucky) to book profits. To force a higher risk appetite, use a more aggressive benchmark e.g. midcap or small-cap index.
