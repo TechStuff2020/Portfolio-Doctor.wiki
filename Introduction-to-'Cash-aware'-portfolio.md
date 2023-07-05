@@ -19,8 +19,8 @@ Thus, the correct value of portfolio (total of cash and equities) hovers around 
 
 Further extending above concept, 
 * any uninvested Cash would also earn small (albeit non-zero) interest 
-* trades would have brokerage costs/fees which impact the net investment
-* investor may be subject to capital gains tax, which cuts into the generated cash from SELL trades
+* trades would have brokerage costs/fees which impact the net investment - more than USD 500 will be required in your broking account for above scenario 
+* capital gains tax will reduced the generated cash from SELL trades
 
 With above factors duly incorporated in portfolio calculation, benchmarking against an index is now more accurate (more real-life) than simple TWR returns. A benchmark could be -
 
