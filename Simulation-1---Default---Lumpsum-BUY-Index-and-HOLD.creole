@@ -14,6 +14,6 @@ Simulated trade:
 | **Buy / Sell** | **Date** |**Symbol** | **Amount (Price of the day x Qty) **|
 | Buy| 01-Jan-22 |Index | $4000 |
 
-> Note that, $4000 is 'Net investment' amount from above trading activity. Investor was required to have $4000 available in cash for above trades - regardless of the fact that not all money was invested for entire duration. Fees and taxes are excluded for simplicity, as they also get applied on Index trade. 
+> Note that, $4000 is 'Net investment' amount from above trading activity. Investor was required to have $4000 available in cash for above trades - regardless of the fact that not all money was invested for entire duration. Fees and taxes are excluded for simplicity, as they also get applied on Index trade (but only once instead of 5 times with 5 actual trades). 
 
-In effect, this simulation will mimic a scenario where the investor opted for buying Index ETF as lumpsum and holding it without trading. 
+In effect, this simulation will mimic a scenario where the investor opted for buying Index ETF in lumpsum and held it without trading. 
